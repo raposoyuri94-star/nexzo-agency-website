@@ -1,0 +1,222 @@
+﻿/* A project-led introduction, built around the studio's own work. */
+.hero {
+  background: #f1f4fc;
+}
+.hero-stage {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 64px;
+  padding-block: 88px 100px;
+}
+.hero .hero-copy {
+  padding: 0;
+  text-align: left;
+}
+.hero .availability {
+  font-size: 14px;
+  color: #4e5e7b;
+}
+.hero .availability::before {
+  display: none;
+}
+.hero h1 {
+  font-size: clamp(48px, 5.3vw, 78px);
+  line-height: 1.08;
+  letter-spacing: -0.065em;
+  margin-top: 24px;
+}
+.hero .hero-copy > p:not(.availability):not(.hero-footnote) {
+  max-width: 420px;
+  color: #56627a;
+  font-size: 17px;
+  line-height: 1.85;
+  margin-top: 26px;
+}
+.hero .hero-actions {
+  justify-content: flex-start;
+  gap: 25px;
+  margin-top: 32px;
+}
+.hero .hero-actions .button,
+.hero .hero-actions .text-button {
+  font-size: 14px;
+}
+.hero .hero-footnote {
+  max-width: 360px;
+  color: #63708a;
+  font-size: 13px;
+  margin-top: 24px;
+}
+.hero-work {
+  position: relative;
+  min-width: 0;
+  padding-bottom: 100px;
+}
+.hero-featured-project {
+  display: block;
+  position: relative;
+}
+.hero-project-preview {
+  padding: 23px;
+  background: #dce3f2;
+  border-radius: 14px 14px 0 0;
+}
+.hero-project-preview .project-visual {
+  box-shadow: 0 12px 30px #303d561a;
+}
+.hero-project-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 22px;
+  background: white;
+  border-radius: 0 0 14px 14px;
+  font-size: 14px;
+}
+.hero-project-caption strong {
+  font-weight: 600;
+}
+.hero-project-caption > span {
+  color: #657087;
+  font-size: 13px;
+}
+.hero-secondary-project {
+  display: block;
+  position: absolute;
+  right: -20px;
+  bottom: 0;
+  width: 57%;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #e2e5ef;
+  border-radius: 10px;
+  box-shadow: 0 16px 36px #24325214;
+  transform: rotate(5deg);
+  transition: transform 180ms ease;
+}
+.hero-secondary-project:hover {
+  transform: rotate(2deg);
+}
+.hero-secondary-project > span {
+  display: block;
+  font-size: 13px;
+  color: #56627a;
+  padding: 9px 2px 0;
+}
+.hero .values-strip {
+  padding-block: 24px;
+  border-color: #dce2ef;
+}
+.hero .values-strip > span {
+  font-size: 14px;
+  color: #56627a;
+}
+.hero .values-strip > div {
+  gap: 24px;
+}
+.hero .values-strip > div > span {
+  font-size: 13px;
+  color: #56627a;
+  gap: 8px;
+}
+.main-nav > a {
+  font-size: 14px;
+}
+.header-contact.button {
+  font-size: 14px;
+}
+.button,
+.text-button {
+  font-size: 14px;
+}
+.section-label,
+.section-bottom-link p {
+  font-size: 14px;
+}
+.footer-main > div > p,
+.footer-nav a,
+.footer-bottom {
+  font-size: 13px;
+}
+@media (max-width: 1000px) {
+  .hero-stage {
+    gap: 32px;
+    padding-block: 65px 80px;
+  }
+  .hero .values-strip {
+    flex-wrap: wrap;
+  }
+  .hero .values-strip > div {
+    flex-wrap: wrap;
+  }
+  .hero-project-caption {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .hero-secondary-project {
+    right: 0;
+    width: 65%;
+  }
+}
+@media (max-width: 760px) {
+  .hero-stage {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-block: 48px;
+  }
+  .hero h1 {
+    font-size: clamp(44px, 9vw, 68px);
+  }
+  .hero .hero-copy > p:not(.availability):not(.hero-footnote) {
+    max-width: 540px;
+    font-size: 16px;
+  }
+  .hero-work {
+    width: 100%;
+    max-width: 540px;
+    margin-inline: auto;
+    padding: 0 12px 85px 0;
+  }
+  .hero-project-preview {
+    padding: 20px;
+  }
+  .hero-project-caption {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+  .hero-secondary-project {
+    width: 54%;
+    right: 5px;
+  }
+  .hero .values-strip {
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .hero .values-strip > div {
+    gap: 14px 20px;
+  }
+  .hero .values-strip svg {
+    width: 16px;
+    height: 16px;
+  }
+  .menu-toggle.icon-button {
+    width: 44px;
+    height: 44px;
+  }
+  .header-contact.button {
+    font-size: 12px;
+    min-height: 44px;
+  }
+  .footer-nav a,
+  .footer-main > div > p,
+  .footer-bottom {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-secondary-project {
+    transition: none;
+  }
+}

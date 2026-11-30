@@ -11,49 +11,51 @@ export default function HomePage() {
   return (
     <>
       <section className="hero">
-        <div className="hero-grid" aria-hidden="true" />
-        <div className="container hero-copy">
-          <p className="availability">Sites pensados para o seu negócio</p>
-          <h1 tabIndex={-1}>
-            Grandes ideias
-            <br />
-            Sites à altura
-          </h1>
-          <p>
-            Criamos sites com a identidade da sua marca
-            <br className="desktop-break" /> e as funcionalidades de que o seu negócio precisa.
-          </p>
-          <div className="hero-actions">
-            <Button to="/contacto">Vamos criar algo</Button>
-            <Link className="text-button" to="/projetos">
-              Ver os projetos
+        <div className="container hero-stage">
+          <div className="hero-copy">
+            <p className="availability">Estúdio de design e desenvolvimento web</p>
+            <h1 tabIndex={-1}>
+              Grandes ideias.
+              <br />
+              Sites à altura.
+            </h1>
+            <p>
+              O seu negócio tem uma identidade. O seu site também deve ter. Criamos experiências
+              digitais à medida, do primeiro esboço ao lançamento.
+            </p>
+            <div className="hero-actions">
+              <Button to="/contacto">Vamos criar algo</Button>
+              <Link className="text-button" to="/projetos">
+                Ver os projetos
+              </Link>
+            </div>
+            <p className="hero-footnote">
+              Design cuidado. Desenvolvimento à medida. Sem complicações.
+            </p>
+          </div>
+          <div className="hero-work">
+            <Link
+              className="hero-featured-project"
+              to="/projetos/morrow-coffee"
+              aria-label="Conhecer o projeto Morrow Coffee"
+            >
+              <div className="hero-project-preview">
+                <ProjectVisual project={projects[0]} eager />
+              </div>
+              <div className="hero-project-caption">
+                <strong>Morrow Coffee</strong>
+                <span>Design e desenvolvimento</span>
+              </div>
+            </Link>
+            <Link
+              className="hero-secondary-project"
+              to="/projetos/hair-kulture"
+              aria-label="Conhecer o projeto Hair Kulture"
+            >
+              <ProjectVisual project={projects[1]} eager />
+              <span>Hair Kulture · Loja online</span>
             </Link>
           </div>
-          <p className="hero-footnote">Design cuidado e desenvolvimento à medida</p>
-        </div>
-        <div className="showcase">
-          <span className="showcase-caption">Alguns dos nossos projetos</span>
-          <Link
-            className="showcase-card showcase-left"
-            to="/projetos/hair-kulture"
-            aria-label="Conhecer o projeto Hair Kulture"
-          >
-            <ProjectVisual project={projects[1]} eager />
-          </Link>
-          <Link
-            className="showcase-card showcase-right"
-            to="/projetos/morrow-coffee"
-            aria-label="Conhecer a ementa do Morrow Coffee"
-          >
-            <ProjectVisual project={projects[0]} detail eager />
-          </Link>
-          <Link
-            className="showcase-card showcase-center"
-            to="/projetos/morrow-coffee"
-            aria-label="Conhecer o projeto Morrow Coffee"
-          >
-            <ProjectVisual project={projects[0]} eager />
-          </Link>
         </div>
         <div className="container values-strip">
           <span>Bom design faz bem ao negócio.</span>
@@ -64,7 +66,7 @@ export default function HomePage() {
             </span>
             <span>
               <Code2 size={17} />
-              Feito em React
+              Desenvolvimento à medida
             </span>
             <span>
               <Globe2 size={16} />
