@@ -1,6 +1,74 @@
 ﻿/* A project-led introduction, built around the studio's own work. */
+.hero-work.project-showcase {
+  padding: 0;
+}
+.project-showcase-track {
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border-radius: 14px;
+}
+.project-showcase-track::-webkit-scrollbar {
+  display: none;
+}
+.hero-showcase-project {
+  display: block;
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+.project-showcase-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 20px;
+}
+.project-showcase-navigation button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: #63708a;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.project-showcase-navigation button[aria-pressed='true'] {
+  color: #3454ff;
+}
+.project-showcase-marker {
+  width: 20px;
+  height: 3px;
+  border-radius: 2px;
+  background: #c6cee0;
+}
+.project-showcase-navigation button[aria-pressed='true'] .project-showcase-marker {
+  background: currentColor;
+}
+.project-showcase-track:focus-visible,
+.project-showcase-navigation button:focus-visible {
+  outline: 2px solid #3454ff;
+  outline-offset: 3px;
+}
 .hero {
   background: #f1f4fc;
+}
+.hero-headline-line {
+  display: block;
+}
+.hero-word-mask {
+  display: inline-block;
+  overflow: clip;
+  vertical-align: top;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+.hero-word {
+  display: inline-block;
 }
 .hero-stage {
   display: grid;

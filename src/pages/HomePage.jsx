@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { Globe2, Code2, Monitor } from 'lucide-react';
 import { projects } from '../data/projects';
 import Button from '../components/ui/Button';
-import ProjectVisual from '../components/projects/ProjectVisual';
+import ProjectShowcase from '../components/projects/ProjectShowcase';
 import ProjectGrid from '../components/projects/ProjectGrid';
 import ServiceList from '../components/sections/ServiceList';
 import ContactBanner from '../components/sections/ContactBanner';
@@ -14,10 +14,21 @@ export default function HomePage() {
         <div className="container hero-stage">
           <div className="hero-copy">
             <p className="availability">Estúdio de design e desenvolvimento web</p>
-            <h1 tabIndex={-1}>
-              Grandes ideias.
-              <br />
-              Sites à altura.
+            <h1
+              className="hero-headline"
+              tabIndex={-1}
+              aria-label="Grandes ideias. Sites à altura."
+            >
+              {['Grandes ideias.', 'Sites à altura.'].map((line) => (
+                <span className="hero-headline-line" aria-hidden="true" key={line}>
+                  {line.split(' ').map((word, index) => (
+                    <span className="hero-word-mask" key={word}>
+                      <span className="hero-word">{word}</span>
+                      {index < line.split(' ').length - 1 ? '\u00a0' : ''}
+                    </span>
+                  ))}
+                </span>
+              ))}
             </h1>
             <p>
               O seu negócio tem uma identidade. O seu site também deve ter. Criamos experiências
@@ -33,29 +44,7 @@ export default function HomePage() {
               Design cuidado. Desenvolvimento à medida. Sem complicações.
             </p>
           </div>
-          <div className="hero-work">
-            <Link
-              className="hero-featured-project"
-              to="/projetos/morrow-coffee"
-              aria-label="Conhecer o projeto Morrow Coffee"
-            >
-              <div className="hero-project-preview">
-                <ProjectVisual project={projects[0]} eager />
-              </div>
-              <div className="hero-project-caption">
-                <strong>Morrow Coffee</strong>
-                <span>Design e desenvolvimento</span>
-              </div>
-            </Link>
-            <Link
-              className="hero-secondary-project"
-              to="/projetos/hair-kulture"
-              aria-label="Conhecer o projeto Hair Kulture"
-            >
-              <ProjectVisual project={projects[1]} eager />
-              <span>Hair Kulture · Loja online</span>
-            </Link>
-          </div>
+          <ProjectShowcase projects={projects} />
         </div>
         <div className="container values-strip">
           <span>Bom design faz bem ao negócio.</span>

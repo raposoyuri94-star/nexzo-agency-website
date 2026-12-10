@@ -123,9 +123,24 @@
   background: #eeeeec;
   border-radius: 0.6cqw;
 }
-.project-visual > img {
-  width: 100%;
+.project-preview-viewport {
   height: calc(100% - 5.7cqw);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #969b9a transparent;
+}
+.project-preview-viewport:focus-visible {
+  outline: 2px solid var(--color-primary, #3454ff);
+  outline-offset: -2px;
+}
+.project-preview-capture {
+  overflow: hidden;
+}
+.project-preview-viewport img {
+  display: block;
+  width: 100%;
+  height: auto;
   object-fit: cover;
   object-position: top;
 }

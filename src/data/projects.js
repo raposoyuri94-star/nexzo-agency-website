@@ -39,6 +39,8 @@ export const projects = [
       'Criámos filtros por textura, pesquisa por nome, favoritos e um carrinho de demonstração. A experiência mantém as escolhas no navegador para permitir continuar a explorar.',
     image: '/images/projects/hair-kulture.jpg',
     detailImage: '/images/projects/hair-kulture-detail.jpg',
+    // Join at the end of the benefits strip; the detail capture repeats 612px.
+    previewJoin: { firstEnd: 756, detailStart: 144, width: 1440 },
     deliverables: [
       'Design de loja e catálogo de produtos',
       'Pesquisa e filtros por textura',
