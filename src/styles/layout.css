@@ -16,15 +16,19 @@
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 0;
   flex-shrink: 0;
 }
 .brand svg {
-  width: 28px;
-  height: 28px;
+  width: 0.88em;
+  height: 0.71em;
+  flex-shrink: 0;
+  margin-right: 0.015em;
   color: var(--color-blue);
 }
 .brand > span {
+  display: inline-flex;
+  align-items: baseline;
   font-family: var(--font-display);
   font-size: 33px;
   font-weight: 800;
@@ -120,9 +124,6 @@
   .brand > span {
     font-size: 29px;
   }
-  .brand svg {
-    width: 25px;
-  }
   .header-contact.button {
     margin-left: auto;
     font-size: 11px;
@@ -176,14 +177,8 @@
   }
 }
 @media (max-width: 420px) {
-  .brand {
-    gap: 6px;
-  }
   .brand > span {
     font-size: 27px;
-  }
-  .brand svg {
-    width: 23px;
   }
   .header-contact.button {
     font-size: 10px;
