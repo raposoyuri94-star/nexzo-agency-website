@@ -1,0 +1,125 @@
+.agency-intro {
+  background: #050505;
+  color: #fff;
+}
+.agency-intro .page-intro {
+  padding-block: 80px;
+}
+.agency-intro .page-intro h1 {
+  font-size: clamp(54px, 8vw, 108px);
+}
+.agency-intro .section-label {
+  color: #9cafff;
+}
+.agency-intro .page-description {
+  color: #b7b7c0;
+}
+.agency-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding-block: 86px;
+}
+.agency-story h2 {
+  font-size: clamp(32px, 3.2vw, 45px);
+}
+.agency-story p,
+.agency-ceo-copy > p:not(.section-label):not(.agency-ceo-role) {
+  color: #596170;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+.agency-story .button {
+  margin-top: 8px;
+}
+.agency-areas {
+  background: #f1f2f6;
+}
+.agency-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+}
+.agency-areas-grid article {
+  border-top: 2px solid #111;
+  padding-top: 26px;
+}
+.agency-areas-grid svg {
+  color: #3358ff;
+  margin-bottom: 22px;
+}
+.agency-areas-grid h3 {
+  margin-bottom: 14px;
+}
+.agency-areas-grid p {
+  color: #596170;
+  font-size: 15px;
+  line-height: 1.85;
+}
+.agency-leadership {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr;
+  gap: 86px;
+  align-items: center;
+  padding-block: 100px;
+}
+.agency-ceo-signature {
+  background: #050505;
+  color: #fff;
+  border-radius: 12px;
+  padding: 45px;
+}
+.agency-ceo-monogram {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(100px, 13vw, 190px);
+  font-weight: 700;
+  letter-spacing: -0.09em;
+  line-height: 1.2;
+}
+.agency-ceo-monogram > span {
+  color: #3358ff;
+}
+.agency-ceo-signature > p {
+  margin-top: 36px;
+  padding-top: 26px;
+  border-top: 1px solid #36363c;
+  color: #b7b7c0;
+  font-size: 23px;
+  line-height: 1.4;
+}
+.agency-ceo-copy h2 {
+  margin-top: 18px;
+  font-size: clamp(38px, 4vw, 58px);
+}
+.agency-ceo-role {
+  color: #3358ff;
+  margin: 12px 0 28px;
+}
+.agency-ceo-copy .button {
+  margin-top: 10px;
+}
+@media (max-width: 760px) {
+  .agency-intro .page-intro {
+    padding-block: 50px;
+  }
+  .agency-story,
+  .agency-leadership {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-block: 56px;
+  }
+  .agency-areas-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .agency-ceo-signature {
+    padding: 30px;
+  }
+  .agency-ceo-monogram {
+    font-size: 110px;
+  }
+  .agency-ceo-signature > p {
+    margin-top: 22px;
+  }
+}

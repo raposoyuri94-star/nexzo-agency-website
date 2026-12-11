@@ -12,7 +12,7 @@ test('as páginas têm conteúdo próprio e carregam diretamente', async ({ page
     ['/projetos', 'Projetos'],
     ['/servicos', 'Serviços'],
     ['/precos', 'Preços'],
-    ['/estudio', 'estúdio'],
+    ['/estudio', 'Nexzo Agency'],
     ['/contacto', 'Contacto'],
     ['/privacidade', 'Privacidade'],
     ['/projetos/morrow-coffee', 'Morrow Coffee'],

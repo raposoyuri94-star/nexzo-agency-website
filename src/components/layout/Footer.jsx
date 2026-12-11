@@ -11,7 +11,7 @@ export default function Footer() {
           <div>
             <Brand />
             <p>
-              Um estúdio independente
+              Uma agência independente
               <br />
               de design e desenvolvimento.
             </p>

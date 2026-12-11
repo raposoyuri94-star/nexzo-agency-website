@@ -31,8 +31,9 @@ export const publicPages = [
   },
   {
     path: '/estudio',
-    title: 'O estúdio | Nexzo',
-    description: 'Conheça a Nexzo e o nosso processo de design e desenvolvimento de sites.',
+    title: 'A Nexzo Agency | Yuri Raposo, CEO e programador',
+    description:
+      'Conheça a Nexzo Agency, os nossos serviços digitais e Yuri Raposo, CEO e programador da agência.',
   },
   {
     path: '/contacto',

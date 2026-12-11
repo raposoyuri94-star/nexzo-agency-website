@@ -17,7 +17,7 @@ export default function HomePage() {
               <span className="studio-spark" aria-hidden="true">
                 ✳
               </span>
-              Estúdio de design e desenvolvimento web
+              Agência de design e desenvolvimento web
             </p>
             <h1
               className="hero-headline"

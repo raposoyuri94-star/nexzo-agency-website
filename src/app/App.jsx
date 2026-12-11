@@ -7,7 +7,7 @@ import ProjectsPage from '../pages/ProjectsPage';
 import ProjectDetailPage from '../pages/ProjectDetailPage';
 import ServicesPage from '../pages/ServicesPage';
 import PricingPage from '../pages/PricingPage';
-import StudioPage from '../pages/StudioPage';
+import AgencyPage from '../pages/AgencyPage';
 import ContactPage from '../pages/ContactPage';
 import PrivacyPage from '../pages/PrivacyPage';
 import NotFoundPage from '../pages/NotFoundPage';
@@ -23,7 +23,7 @@ export default function App() {
           <Route path="projetos/:slug" element={<ProjectDetailPage />} />
           <Route path="servicos" element={<ServicesPage />} />
           <Route path="precos" element={<PricingPage />} />
-          <Route path="estudio" element={<StudioPage />} />
+          <Route path="estudio" element={<AgencyPage />} />
           <Route path="contacto" element={<ContactPage />} />
           <Route path="privacidade" element={<PrivacyPage />} />
           <Route path="*" element={<NotFoundPage />} />

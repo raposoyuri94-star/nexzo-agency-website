@@ -18,5 +18,5 @@ export const navigation = [
   { to: '/projetos', label: 'Projetos' },
   { to: '/servicos', label: 'Serviços' },
   { to: '/precos', label: 'Preços' },
-  { to: '/estudio', label: 'O estúdio' },
+  { to: '/estudio', label: 'A Nexzo' },
 ];
