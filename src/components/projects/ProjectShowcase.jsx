@@ -15,6 +15,12 @@ export default function ProjectShowcase({ projects }) {
   }
   return (
     <div className="hero-work project-showcase" role="region" aria-label="Projetos em destaque">
+      <div className="project-showcase-heading">
+        <span>Em destaque</span>
+        <span aria-live="polite">
+          {String(active + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}
+        </span>
+      </div>
       <div
         className="project-showcase-track"
         ref={track}

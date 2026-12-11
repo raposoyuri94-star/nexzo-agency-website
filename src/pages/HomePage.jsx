@@ -13,7 +13,12 @@ export default function HomePage() {
       <section className="hero">
         <div className="container hero-stage">
           <div className="hero-copy">
-            <p className="availability">Estúdio de design e desenvolvimento web</p>
+            <p className="availability">
+              <span className="studio-spark" aria-hidden="true">
+                ✳
+              </span>
+              Estúdio de design e desenvolvimento web
+            </p>
             <h1
               className="hero-headline"
               tabIndex={-1}
@@ -64,7 +69,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <section className="section container">
+      <section className="section container home-work-section">
         <div className="section-heading">
           <div>
             <span className="section-label">O nosso trabalho</span>
@@ -76,7 +81,7 @@ export default function HomePage() {
         </div>
         <ProjectGrid projects={projects} />
       </section>
-      <section className="section surface-section">
+      <section className="section surface-section home-services-section">
         <div className="container">
           <div className="section-heading">
             <div>
