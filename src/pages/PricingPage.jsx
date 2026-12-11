@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react';
-import { pricingPlans, monthlyMaintenance } from '../data/pricing';
+import { pricingPlans, monthlyPlans } from '../data/pricing';
 import { pricingFaqs } from '../data/faqs';
 import { formatMoney } from '../features/pricing/estimate';
 import EstimateCalculator from '../features/pricing/EstimateCalculator';
@@ -24,10 +24,7 @@ export default function PricingPage() {
       <section className="container pricing-section" aria-label="Preços estimados dos serviços">
         <div className="pricing-grid">
           {pricingPlans.map((plan) => (
-            <article
-              className={`pricing-card${plan.featured ? ' pricing-featured' : ''}`}
-              key={plan.id}
-            >
+            <article className="pricing-card pricing-featured" key={plan.id}>
               <span className="plan-scope">{plan.scope}</span>
               <h2>{plan.name}</h2>
               <p>{plan.subtitle}</p>
@@ -44,26 +41,54 @@ export default function PricingPage() {
                   </li>
                 ))}
               </ul>
-              <Button to={`/contacto?plano=${plan.id}`} secondary={!plan.featured}>
-                Falar sobre este projeto
-              </Button>
+              <Button to={`/contacto?plano=${plan.id}`}>Falar sobre este projeto</Button>
             </article>
           ))}
         </div>
-        <article className="pricing-card" style={{ marginTop: '24px' }}>
-          <h2>Manutenção do site</h2>
-          <div className="plan-price">
-            <strong>{formatMoney(monthlyMaintenance)}</strong>
-            <span>por mês</span>
-          </div>
-          <p>Serviço mensal de manutenção. O âmbito é definido na proposta.</p>
-          <Button to="/contacto?servico=other" secondary>
-            Pedir manutenção
-          </Button>
-        </article>
         <p className="pricing-disclaimer">
-          Valores indicativos em MZN. Domínio, alojamento, conteúdos e serviços externos são
-          orçamentados à parte. A proposta define o âmbito, os prazos e as condições de pagamento.
+          Valores de criação por projeto, em MZN. Os planos mensais abaixo são contratados à parte e
+          indicam quando o domínio e o alojamento estão incluídos. A proposta define o âmbito, os
+          prazos e as condições de pagamento.
+        </p>
+      </section>
+      <section
+        className="container pricing-section monthly-plans"
+        aria-labelledby="monthly-plans-title"
+      >
+        <div className="section-heading">
+          <div>
+            <h2 id="monthly-plans-title">Planos mensais</h2>
+            <p className="monthly-intro">
+              Manutenção, alojamento e gestão para acompanhar o seu negócio.
+            </p>
+          </div>
+        </div>
+        <div className="pricing-grid">
+          {monthlyPlans.map((plan) => (
+            <article className="pricing-card pricing-featured monthly-plan" key={plan.id}>
+              <span className="plan-scope">Serviço mensal</span>
+              <h3>{plan.name}</h3>
+              <p>{plan.subtitle}</p>
+              <div className="plan-price">
+                <strong>{formatMoney(plan.price)}</strong>
+                <span>por mês</span>
+              </div>
+              <ul className="included-list">
+                {plan.includes.map((item) => (
+                  <li key={item}>
+                    <Check size={16} aria-hidden="true" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <p className="monthly-plan-note">{plan.note}</p>
+              <Button to={`/contacto?mensal=${plan.id}`}>Pedir este plano</Button>
+            </article>
+          ))}
+        </div>
+        <p className="pricing-disclaimer">
+          Valores mensais em MZN. As funcionalidades do sistema de gestão e o âmbito da manutenção
+          são definidos na proposta.
         </p>
       </section>
       <EstimateCalculator />

@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { draftKey, emptyDraft, parseDraft } from './projectBrief';
 import { estimateFromSearch, formatRange } from '../pricing/estimate';
+import { monthlyPlans } from '../../data/pricing';
+import { formatMoney } from '../pricing/estimate';
 
 export default function useProjectDraft(search) {
   const [form, setForm] = useState({ ...emptyDraft });
@@ -20,6 +22,19 @@ export default function useProjectDraft(search) {
   useEffect(() => {
     setForm((draft) => {
       const params = new URLSearchParams(search);
+      const monthly = monthlyPlans.find((plan) => plan.id === params.get('mensal'));
+      if (monthly) {
+        const previousDetails = draft.details.startsWith('Tenho interesse no plano ')
+          ? draft.details.split('\n\n').slice(1).join('\n\n')
+          : draft.details;
+        return {
+          ...draft,
+          service: 'other',
+          budget: `${formatMoney(monthly.price)} por mês`,
+          details:
+            `Tenho interesse no plano ${monthly.name}, por ${formatMoney(monthly.price)} por mês. ${monthly.note}\n\n${previousDetails}`.trim(),
+        };
+      }
       if (params.has('plano')) {
         const estimate = estimateFromSearch(search);
         const previousDetails = draft.details.startsWith('Tenho interesse no plano ')

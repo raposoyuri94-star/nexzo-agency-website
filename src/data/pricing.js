@@ -51,3 +51,39 @@ export const pricingPlans = [
 export const pricingExtras = { extraPage: { min: 2500, max: 4500 } };
 
 export const monthlyMaintenance = 5000;
+
+export const monthlyPlans = [
+  {
+    id: 'manutencao-sem-dominio',
+    name: 'Manutenção sem domínio',
+    price: 3500,
+    subtitle: 'Para quem já tem o seu domínio',
+    includes: ['Manutenção do site', 'Alojamento (hosting) incluído'],
+    note: 'Nome de domínio e respetiva renovação não incluídos.',
+  },
+  {
+    id: 'manutencao-completa',
+    name: 'Manutenção completa',
+    price: monthlyMaintenance,
+    subtitle: 'O seu site acompanhado num só plano',
+    includes: [
+      'Manutenção do site',
+      'Alojamento (hosting) incluído',
+      'Nome de domínio e renovação incluídos',
+    ],
+    note: 'Hosting, domínio e manutenção no mesmo valor mensal.',
+  },
+  {
+    id: 'sistema-gestao',
+    name: 'Sistema de gestão',
+    price: 6500,
+    subtitle: 'Para restaurantes e lojas',
+    includes: [
+      'Sistema de gestão para o seu negócio',
+      'Alojamento (hosting) incluído',
+      'Nome de domínio e renovação incluídos',
+      'Manutenção do sistema incluída',
+    ],
+    note: 'Tudo incluído: sistema de gestão, hosting, domínio e manutenção.',
+  },
+];

@@ -1,4 +1,18 @@
 /* Nexzo: black stages, white space and the studio's signature blue. */
+.monthly-intro {
+  margin-top: 14px;
+  color: var(--color-muted);
+  font-size: 15px;
+}
+.monthly-plan h3 {
+  font-size: 23px;
+}
+.monthly-plan > .monthly-plan-note {
+  min-height: 0;
+  margin: 0 0 20px;
+  color: #515c70;
+  font-size: 12px;
+}
 :root {
   --color-black: #050505;
   --color-ink: #111111;
