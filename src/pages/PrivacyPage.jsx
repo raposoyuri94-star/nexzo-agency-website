@@ -30,13 +30,22 @@ export default function PrivacyPage() {
           formulário guarda um rascunho no armazenamento local do navegador para poder continuar a
           preenchê-lo mais tarde.
         </p>
-        <h2>Preparar e enviar um email</h2>
-        <p>
-          O formulário prepara uma mensagem para {site.email}. Os detalhes são transferidos para a
-          aplicação que escolher quando abrir o email ou o Gmail. O envio tem de ser confirmado
-          nessa aplicação. O site não envia emails automaticamente nem guarda os pedidos num
-          servidor.
-        </p>
+        <h2>Enviar o pedido</h2>
+        {site.formKey ? (
+          <p>
+            Quando envia o formulário, o nome, o email e os detalhes do projeto são transmitidos
+            através do serviço Web3Forms e entregues por email a {site.email}. Usamos estes dados
+            apenas para responder ao seu pedido. Se o envio falhar, pode enviar os mesmos detalhes
+            pela sua aplicação de email.
+          </p>
+        ) : (
+          <p>
+            O formulário prepara uma mensagem para {site.email}. Os detalhes são transferidos para a
+            aplicação que escolher quando abrir o email ou o Gmail. O envio tem de ser confirmado
+            nessa aplicação. O site não envia emails automaticamente nem guarda os pedidos num
+            servidor.
+          </p>
+        )}
         <h2>Guardar uma cópia</h2>
         <p>Se descarregar o resumo, o ficheiro de texto fica no seu dispositivo.</p>
         <h2>Fontes e alojamento</h2>

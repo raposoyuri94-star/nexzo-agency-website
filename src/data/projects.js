@@ -13,8 +13,8 @@ export const projects = [
       'Dar ao café uma presença digital que comunique o ambiente da marca e permita conhecer a oferta sem complicar a navegação.',
     approach:
       'Demos destaque às imagens dos produtos e organizámos as bebidas por categoria. Criámos também um guia para ajudar a descobrir cada tipo de café.',
-    image: '/images/projects/morrow.jpg',
-    detailImage: '/images/projects/morrow-detail.jpg',
+    image: '/images/projects/morrow.webp',
+    detailImage: '/images/projects/morrow-detail.webp',
     deliverables: [
       'Design adaptado a todos os ecrãs',
       'Ementa com filtros por categoria',
@@ -37,8 +37,8 @@ export const projects = [
       'Apresentar diferentes texturas e comprimentos de forma clara, dando espaço às imagens e facilitando a descoberta dos produtos.',
     approach:
       'Criámos filtros por textura, pesquisa por nome, favoritos e um carrinho de demonstração. A experiência mantém as escolhas no navegador para permitir continuar a explorar.',
-    image: '/images/projects/hair-kulture.jpg',
-    detailImage: '/images/projects/hair-kulture-detail.jpg',
+    image: '/images/projects/hair-kulture.webp',
+    detailImage: '/images/projects/hair-kulture-detail.webp',
     // Join at the end of the benefits strip; the detail capture repeats 612px.
     previewJoin: { firstEnd: 756, detailStart: 144, width: 1440 },
     deliverables: [

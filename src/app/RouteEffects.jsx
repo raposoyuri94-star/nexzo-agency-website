@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router';
 import { getPageMetadata } from './pageMetadata';
-import { pageUrl } from '../config/site';
+import { canonicalUrl } from '../config/site';
 
 export default function RouteEffects() {
   const { pathname } = useLocation();
@@ -27,7 +27,10 @@ export default function RouteEffects() {
         canonical.rel = 'canonical';
         document.head.appendChild(canonical);
       }
-      canonical.href = pageUrl(page.path);
+      canonical.href = canonicalUrl(page.path);
+      document
+        .querySelector('meta[property="og:url"]')
+        ?.setAttribute('content', canonicalUrl(page.path));
     }
     window.scrollTo({ top: 0, behavior: 'instant' });
     const frame = requestAnimationFrame(() =>
