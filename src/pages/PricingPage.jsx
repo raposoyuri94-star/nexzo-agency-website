@@ -66,7 +66,10 @@ export default function PricingPage() {
         <div className="pricing-grid">
           {monthlyPlans.map((plan) => (
             <article className="pricing-card pricing-featured monthly-plan" key={plan.id}>
-              <span className="plan-scope">Serviço mensal</span>
+              <div className="monthly-plan-heading">
+                <span className="plan-scope">Serviço mensal</span>
+                {plan.promotion && <span className="plan-promotion">{plan.promotion}</span>}
+              </div>
               <h3>{plan.name}</h3>
               <p>{plan.subtitle}</p>
               <div className="plan-price">

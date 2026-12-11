@@ -4,7 +4,7 @@ test('monthly plans show inclusions and carry the selected monthly price to cont
   page,
 }) => {
   for (const [id, name, price] of [
-    ['manutencao-sem-dominio', 'Manutenção sem domínio', '3 500'],
+    ['manutencao-sem-dominio', 'Manutenção sem domínio', '4 000'],
     ['manutencao-completa', 'Manutenção completa', '5 000'],
     ['sistema-gestao', 'Sistema de gestão', '6 500'],
   ]) {

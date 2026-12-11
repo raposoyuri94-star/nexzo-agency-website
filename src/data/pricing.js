@@ -56,7 +56,7 @@ export const monthlyPlans = [
   {
     id: 'manutencao-sem-dominio',
     name: 'Manutenção sem domínio',
-    price: 3500,
+    price: 4000,
     subtitle: 'Para quem já tem o seu domínio',
     includes: ['Manutenção do site', 'Alojamento (hosting) incluído'],
     note: 'Nome de domínio e respetiva renovação não incluídos.',
@@ -65,13 +65,14 @@ export const monthlyPlans = [
     id: 'manutencao-completa',
     name: 'Manutenção completa',
     price: monthlyMaintenance,
+    promotion: 'Promoção',
     subtitle: 'O seu site acompanhado num só plano',
     includes: [
       'Manutenção do site',
       'Alojamento (hosting) incluído',
       'Nome de domínio e renovação incluídos',
     ],
-    note: 'Hosting, domínio e manutenção no mesmo valor mensal.',
+    note: 'Preço promocional: hosting, domínio e manutenção por 5 000 MT por mês.',
   },
   {
     id: 'sistema-gestao',

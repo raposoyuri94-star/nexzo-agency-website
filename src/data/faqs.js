@@ -22,7 +22,7 @@ export const faqs = [
   {
     question: 'O que acontece depois do lançamento?',
     answer:
-      'Apresentamos o site e explicamos como utilizá-lo. Disponibilizamos manutenção com hosting por 3 500 MT por mês, sem domínio; manutenção com hosting e domínio por 5 000 MT por mês; e um sistema de gestão para restaurantes e lojas por 6 500 MT por mês, com sistema, hosting, domínio e manutenção incluídos.',
+      'Apresentamos o site e explicamos como utilizá-lo. Disponibilizamos manutenção com hosting por 4 000 MT por mês, sem domínio; manutenção com hosting e domínio por 5 000 MT por mês; e um sistema de gestão para restaurantes e lojas por 6 500 MT por mês, com sistema, hosting, domínio e manutenção incluídos.',
   },
 ];
 
@@ -35,7 +35,7 @@ export const pricingFaqs = [
   {
     question: 'O domínio e o alojamento estão incluídos?',
     answer:
-      'As estimativas de criação do site são por projeto. Nos planos mensais, 3 500 MT inclui manutenção e hosting, sem domínio; 5 000 MT inclui manutenção, hosting e domínio; e 6 500 MT inclui sistema de gestão para restaurantes e lojas, hosting, domínio e manutenção.',
+      'As estimativas de criação do site são por projeto. Nos planos mensais, 4 000 MT inclui manutenção e hosting, sem domínio; 5 000 MT inclui manutenção, hosting e domínio; e 6 500 MT inclui sistema de gestão para restaurantes e lojas, hosting, domínio e manutenção.',
   },
   {
     question: 'Como são definidos os pagamentos e os prazos?',
