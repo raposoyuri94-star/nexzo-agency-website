@@ -1,7 +1,7 @@
 export const site = {
   name: 'Nexzo',
   email: import.meta.env?.VITE_CONTACT_EMAIL?.trim() || 'nexzoagency@gmail.com',
-  origin: import.meta.env?.VITE_SITE_ORIGIN || 'https://nexzoagency.co',
+  origin: import.meta.env?.VITE_SITE_ORIGIN || 'https://raposoyuri94-star.github.io',
   // Chave gratuita de https://web3forms.com: com ela, o formulário envia o pedido diretamente.
   formKey: import.meta.env?.VITE_WEB3FORMS_KEY?.trim() || '',
   basePath: import.meta.env?.BASE_URL || '/',
