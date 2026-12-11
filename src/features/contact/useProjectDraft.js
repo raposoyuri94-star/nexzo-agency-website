@@ -65,5 +65,6 @@ export default function useProjectDraft(search) {
 
   const update = (event) =>
     setForm((current) => ({ ...current, [event.target.name]: event.target.value }));
-  return { form, update };
+  const reset = () => setForm({ ...emptyDraft });
+  return { form, update, reset };
 }

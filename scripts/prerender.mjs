@@ -20,7 +20,7 @@ const escape = (value) =>
 
 try {
   const { render } = await server.ssrLoadModule('/src/entry-server.jsx');
-  const { pageUrl } = await server.ssrLoadModule('/src/config/site.js');
+  const { pageUrl, canonicalUrl } = await server.ssrLoadModule('/src/config/site.js');
   for (const pathname of [...publicPages.map(({ path: route }) => route), '/404']) {
     const metadata = getPageMetadata(pathname);
     const html = template
@@ -39,7 +39,14 @@ try {
         '<!--page-head-->',
         metadata.noindex
           ? '<meta name="robots" content="noindex" />'
-          : `<link rel="canonical" href="${pageUrl(pathname)}" />`,
+          : [
+              `<link rel="canonical" href="${canonicalUrl(pathname)}" />`,
+              `<meta property="og:url" content="${canonicalUrl(pathname)}" />`,
+              `<meta property="og:image" content="${pageUrl('/og-image.png')}" />`,
+              '<meta property="og:image:width" content="1200" />',
+              '<meta property="og:image:height" content="630" />',
+              `<meta property="og:image:alt" content="Nexzo, agência de design e desenvolvimento web" />`,
+            ].join('\n    '),
       );
     const destination =
       pathname === '/404'
@@ -53,7 +60,11 @@ try {
   }
   await writeFile(
     path.join(directory, 'sitemap.xml'),
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${publicPages.map(({ path: route }) => `<url><loc>${pageUrl(route)}</loc></url>`).join('')}</urlset>\n`,
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${publicPages.map(({ path: route }) => `<url><loc>${canonicalUrl(route)}</loc></url>`).join('')}</urlset>\n`,
+  );
+  await writeFile(
+    path.join(directory, 'robots.txt'),
+    `User-agent: *\nAllow: /\n\nSitemap: ${pageUrl('/sitemap.xml')}\n`,
   );
   await writeFile(path.join(directory, '.nojekyll'), '');
   console.log(`Pré-renderizadas ${publicPages.length} páginas e uma página de erro.`);

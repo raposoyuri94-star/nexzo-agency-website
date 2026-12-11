@@ -62,7 +62,7 @@ test('navega para projetos reais e usa histórico do navegador', async ({ page }
   await page.getByRole('button', { name: 'Detalhes do site' }).click();
   await expect(page.locator('.project-gallery img')).toHaveAttribute(
     'src',
-    deploymentPath('/images/projects/morrow-detail.jpg'),
+    deploymentPath('/images/projects/morrow-detail.webp'),
   );
   await page.goBack();
   await expect(page).toHaveURL(/\/projetos$/);
